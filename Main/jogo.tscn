@@ -7,7 +7,7 @@
 [ext_resource type="Script" uid="uid://cicnh1vufhhwc" path="res://Main/TelaDoJogo.gd" id="4_kxv83"]
 [ext_resource type="Script" uid="uid://bhux87js37v4m" path="res://Main/Telas.gd" id="6_4wghm"]
 [ext_resource type="PackedScene" uid="uid://xhxmyfvoon4g" path="res://Main/Poderes/AreaSpawnPoderes.tscn" id="7_u86i4"]
-[ext_resource type="Texture2D" uid="uid://cuspn4llfkeah" path="res://resources/images/guara.png" id="8_yt2iy"]
+[ext_resource type="Texture2D" path="res://resources/images/guara.jpeg" id="8_yt2iy"]
 [ext_resource type="Script" uid="uid://bul0pkkqqghlk" path="res://Main/Login.gd" id="9_f5b6f"]
 [ext_resource type="Script" uid="uid://bk152acg05a60" path="res://Main/GameMusic.gd" id="9_g5x34"]
 [ext_resource type="Script" uid="uid://bu21wfs2dpipv" path="res://Main/TelaDeSom.gd" id="9_w7r42"]
@@ -299,10 +299,13 @@ flat = true
 alignment = 0
 
 [node name="TextureRect" type="TextureRect" parent="Telas/Principal/Criador"]
+custom_minimum_size = Vector2(128, 128)
 layout_mode = 2
 size_flags_horizontal = 8
 size_flags_vertical = 8
 texture = ExtResource("8_yt2iy")
+expand_mode = 1
+stretch_mode = 5
 
 [node name="Label" type="Label" parent="Telas/Principal"]
 layout_mode = 2

@@ -2,29 +2,38 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://cuspn4llfkeah"
-path="res://.godot/imported/guara.png-818b14b657b61e64817d36bddb710642.ctex"
+uid="uid://bhqqt7ox6jt7j"
+path="res://.godot/imported/guara.jpeg-8262c3f7ab13b93d348c328110b5372e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://resources/images/guara.png"
-dest_files=["res://.godot/imported/guara.png-818b14b657b61e64817d36bddb710642.ctex"]
+source_file="res://resources/images/guara.jpeg"
+dest_files=["res://.godot/imported/guara.jpeg-8262c3f7ab13b93d348c328110b5372e.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
 compress/hdr_compression=1
 compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
 process/fix_alpha_border=true
 process/premult_alpha=false
 process/normal_map_invert_y=false
